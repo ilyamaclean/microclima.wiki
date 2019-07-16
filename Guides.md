@@ -1,1 +1,0 @@
-[Rtools-Installation (Windows Only)](https://github.com/ilyamaclean/microclima/wiki/Rtools-Installation-%5BWindows-Only%5D)
